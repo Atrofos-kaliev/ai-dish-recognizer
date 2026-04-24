@@ -15,7 +15,7 @@ export async function POST(req: Request) {
         const bytes = await image.arrayBuffer();
         const buffer = Buffer.from(bytes);
 
-        const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
+        const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash-lite" });
 
         const prompt = `
       Ты — профессиональный гастрономический гид. Определи блюдо на фото.
